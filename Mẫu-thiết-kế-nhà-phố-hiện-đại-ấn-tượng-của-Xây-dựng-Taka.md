@@ -25,7 +25,7 @@ Các mẫu thiết kế nhà phố hiện đại 3 tầng ấn tượng của X�
 ![nhà phố hiện đại](http://congtyxaydung.net/wp-content/uploads/2019/09/mau-thiet-ke-nha-pho-hien-dai-26.jpg)
 ![nhà phố hiện đại](http://congtyxaydung.net/wp-content/uploads/2019/09/mau-thiet-ke-nha-pho-hien-dai-27.jpg)
 
-Để phù hợp với bối cảnh đô thị nhộn nhịp, dân cư đông đúc, những ngôi nhà phố hiện đại được xây dựng dần hướng đến sự tối giản, tập trung phần nhiều vào bố trí công năng, mặt khác đảm bảo vẻ đẹp kiến trúc thông qua các giải pháp kiến trúc hình khối, đơn giản không rườm rà, hạn chế nhiều chi tiết trang trí nhằm hướng đến tính tiện nghi, giảm thiểu tối đa công sức, chi phí cũng như thời gian bảo dưỡng.
+Để phù hợp với bối cảnh đô thị nhộn nhịp, dân cư đông đúc, những ngôi nhà phố hiện đại được xây dựng dần hướng đến sự tối giản, tập trung phần nhiều vào bố trí công năng, mặt khác đảm bảo vẻ đẹp kiến trúc thông qua các giải pháp kiến trúc hình khối, đơn giản không rườm rà, hạn chế nhiều chi tiết trang trí nhằm hướng đến tính tiện nghi, giảm thiểu tối đa công sức, chi phí cũng như thời gian bảo dưỡng. Nguồn ảnh: http://congtyxaydung.net/mau-thiet-ke-nha-pho-hien-dai
 
 CTY CP TƯ VẤN THIẾT KẾ XÂY DỰNG TAKA<br />
 Địa chỉ: 33 đường 6D, Phường Phước Bình, Quận 9, Tp.HCM<br />
